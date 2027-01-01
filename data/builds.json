@@ -1,19 +1,39 @@
 {
-  "generated_at": "2027-01-01T09:34:23Z",
-  "upstream_sha": "4a93b8b6e08919015da539ece59b669e73295256",
+  "generated_at": "2027-01-01T18:02:37Z",
+  "upstream_sha": "fb5be68cc0a4f73f7a7d7989316e9639fceaf618",
   "last_built_sha": "4a93b8b6e08919015da539ece59b669e73295256",
-  "just_dispatched": false,
+  "just_dispatched": true,
   "repo_stars": 0,
   "total_downloads": 0,
   "releases_count": 0,
   "workflows": [
     {
       "file": "harbour_bcc_32.yml",
-      "run": null
+      "run": {
+        "id": 53177371297,
+        "run_number": 1,
+        "status": "completed",
+        "conclusion": "failure",
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177371297",
+        "updated_at": "2027-01-01T18:02:29Z",
+        "created_at": "2027-01-01T18:02:04Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_bcc_64.yml",
-      "run": null
+      "run": {
+        "id": 53177373652,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177373652",
+        "updated_at": "2027-01-01T18:02:09Z",
+        "created_at": "2027-01-01T18:02:05Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_bcc78_32.yml",
@@ -25,82 +45,328 @@
     },
     {
       "file": "harbour_clang_32.yml",
-      "run": null
+      "run": {
+        "id": 53177376035,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177376035",
+        "updated_at": "2027-01-01T18:02:11Z",
+        "created_at": "2027-01-01T18:02:07Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_clang_64.yml",
-      "run": null
+      "run": {
+        "id": 53177378615,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177378615",
+        "updated_at": "2027-01-01T18:02:12Z",
+        "created_at": "2027-01-01T18:02:08Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_zig_32.yml",
-      "run": null
+      "run": {
+        "id": 53177381053,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177381053",
+        "updated_at": "2027-01-01T18:02:13Z",
+        "created_at": "2027-01-01T18:02:09Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_zig_64.yml",
-      "run": null
+      "run": {
+        "id": 53177383502,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177383502",
+        "updated_at": "2027-01-01T18:02:15Z",
+        "created_at": "2027-01-01T18:02:10Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_darwin_osx.yml",
-      "run": null
+      "run": {
+        "id": 53177385972,
+        "run_number": 1,
+        "status": "queued",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177385972",
+        "updated_at": "2027-01-01T18:02:12Z",
+        "created_at": "2027-01-01T18:02:12Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_darwin_osx_x86.yml",
-      "run": null
+      "run": {
+        "id": 53177388336,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177388336",
+        "updated_at": "2027-01-01T18:02:18Z",
+        "created_at": "2027-01-01T18:02:13Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_mingw_32.yml",
-      "run": null
+      "run": {
+        "id": 53177390711,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177390711",
+        "updated_at": "2027-01-01T18:02:18Z",
+        "created_at": "2027-01-01T18:02:14Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_mingw_64.yml",
-      "run": null
+      "run": {
+        "id": 53177393159,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177393159",
+        "updated_at": "2027-01-01T18:02:20Z",
+        "created_at": "2027-01-01T18:02:15Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_msvc_32.yml",
-      "run": null
+      "run": {
+        "id": 53177395601,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177395601",
+        "updated_at": "2027-01-01T18:02:20Z",
+        "created_at": "2027-01-01T18:02:16Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_msvc_64.yml",
-      "run": null
+      "run": {
+        "id": 53177398380,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177398380",
+        "updated_at": "2027-01-01T18:02:22Z",
+        "created_at": "2027-01-01T18:02:18Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_watcom.yml",
-      "run": null
+      "run": {
+        "id": 53177400973,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177400973",
+        "updated_at": "2027-01-01T18:02:24Z",
+        "created_at": "2027-01-01T18:02:19Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_ubuntu_64.yml",
-      "run": null
+      "run": {
+        "id": 53177403246,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177403246",
+        "updated_at": "2027-01-01T18:02:24Z",
+        "created_at": "2027-01-01T18:02:20Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_ubuntu_arm64.yml",
-      "run": null
+      "run": {
+        "id": 53177405658,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177405658",
+        "updated_at": "2027-01-01T18:02:28Z",
+        "created_at": "2027-01-01T18:02:21Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_win64_ADS_msvc.yml",
-      "run": null
+      "run": {
+        "id": 53177408018,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177408018",
+        "updated_at": "2027-01-01T18:02:26Z",
+        "created_at": "2027-01-01T18:02:23Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_win64_msvc.yml",
-      "run": null
+      "run": {
+        "id": 53177410355,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177410355",
+        "updated_at": "2027-01-01T18:02:28Z",
+        "created_at": "2027-01-01T18:02:24Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_win_arm_msvc.yml",
-      "run": null
+      "run": {
+        "id": 53177412829,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177412829",
+        "updated_at": "2027-01-01T18:02:29Z",
+        "created_at": "2027-01-01T18:02:25Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_android_ndk.yml",
-      "run": null
+      "run": {
+        "id": 53177415812,
+        "run_number": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177415812",
+        "updated_at": "2027-01-01T18:02:32Z",
+        "created_at": "2027-01-01T18:02:27Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_ios.yml",
-      "run": null
+      "run": {
+        "id": 53177418263,
+        "run_number": 1,
+        "status": "queued",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177418263",
+        "updated_at": "2027-01-01T18:02:28Z",
+        "created_at": "2027-01-01T18:02:28Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     },
     {
       "file": "harbour_freebsd.yml",
-      "run": null
+      "run": {
+        "id": 53177420718,
+        "run_number": 1,
+        "status": "queued",
+        "conclusion": null,
+        "html_url": "https://github.com/mirogeorg/Harbour_builder/actions/runs/53177420718",
+        "updated_at": "2027-01-01T18:02:29Z",
+        "created_at": "2027-01-01T18:02:29Z",
+        "head_sha": "b70775066f1d10db25262af73e499778555bb9f0",
+        "run_attempt": 1
+      }
     }
   ],
   "recent_commits": [
+    {
+      "author": "alcz",
+      "date": "2027-01-01T16:15:30Z",
+      "html_url": "https://github.com/harbour/core/commit/fb5be68cc0a4f73f7a7d7989316e9639fceaf618",
+      "sha": "fb5be68cc0a4f73f7a7d7989316e9639fceaf618",
+      "short_sha": "fb5be68",
+      "subject": "2027-01-01 17:15 UTC+0100 Aleksander Czajczynski (hb fki.pl)"
+    },
+    {
+      "author": "alcz",
+      "date": "2027-01-01T15:32:28Z",
+      "html_url": "https://github.com/harbour/core/commit/be14f20438ee4bbb3a7fac8be2f33c155b93c663",
+      "sha": "be14f20438ee4bbb3a7fac8be2f33c155b93c663",
+      "short_sha": "be14f20",
+      "subject": "2027-01-01 16:32 UTC+0100 Aleksander Czajczynski (hb fki.pl)"
+    },
+    {
+      "author": "alcz",
+      "date": "2027-01-01T13:03:08Z",
+      "html_url": "https://github.com/harbour/core/commit/5c1bcf179dd25f53c545555b0b510ab917c7a27c",
+      "sha": "5c1bcf179dd25f53c545555b0b510ab917c7a27c",
+      "short_sha": "5c1bcf1",
+      "subject": "2027-01-01 14:02 UTC+0100 Aleksander Czajczynski (hb fki.pl)"
+    },
+    {
+      "author": "alcz",
+      "date": "2027-01-01T11:45:41Z",
+      "html_url": "https://github.com/harbour/core/commit/6593c1c57fe0e467ed90a6a9da82d9eb62e0b591",
+      "sha": "6593c1c57fe0e467ed90a6a9da82d9eb62e0b591",
+      "short_sha": "6593c1c",
+      "subject": "2027-01-01 12:45 UTC+0200 Aleksander Czajczynski (hb fki.pl)"
+    },
+    {
+      "author": "alcz",
+      "date": "2027-01-01T11:26:49Z",
+      "html_url": "https://github.com/harbour/core/commit/b253982f0a2f92fa210b58e27a125dce7bbff5ab",
+      "sha": "b253982f0a2f92fa210b58e27a125dce7bbff5ab",
+      "short_sha": "b253982",
+      "subject": "2027-01-01 12:26 UTC+0100 Aleksander Czajczynski (hb fki.pl)"
+    },
+    {
+      "author": "bedipritpal",
+      "date": "2027-01-01T11:05:13Z",
+      "html_url": "https://github.com/harbour/core/commit/4a33f2f651adc315bc7ffb52565130feecb719ba",
+      "sha": "4a33f2f651adc315bc7ffb52565130feecb719ba",
+      "short_sha": "4a33f2f",
+      "subject": "2026-12-13 02:54 UTC-0800 Pritpal Bedi (bedipritpal hotmail.com)"
+    },
+    {
+      "author": "alcz",
+      "date": "2027-01-01T10:47:30Z",
+      "html_url": "https://github.com/harbour/core/commit/7dcf693fc0bd4cb553af7a78c5c970b3846b3748",
+      "sha": "7dcf693fc0bd4cb553af7a78c5c970b3846b3748",
+      "short_sha": "7dcf693",
+      "subject": "2027-01-01 11:47 UTC+0100 Aleksander Czajczynski (hb fki.pl)"
+    },
     {
       "author": "alcz",
       "date": "2026-12-27T23:29:21Z",
@@ -124,62 +390,6 @@
       "sha": "8d66134aa9f5d554c369c47714d96691eef41232",
       "short_sha": "8d66134",
       "subject": "2026-12-23 00:42 UTC+0100 Aleksander Czajczynski (hb fki.pl)"
-    },
-    {
-      "author": "druzus",
-      "date": "2026-12-22T05:51:30Z",
-      "html_url": "https://github.com/harbour/core/commit/f363d963a7ec7c2927efe1801fede7e31f774a64",
-      "sha": "f363d963a7ec7c2927efe1801fede7e31f774a64",
-      "short_sha": "f363d96",
-      "subject": "2026-12-22 06:51 UTC+0100 Przemyslaw Czerpak (druzus/at/sen.waw.pl)"
-    },
-    {
-      "author": "alcz",
-      "date": "2026-12-17T21:08:08Z",
-      "html_url": "https://github.com/harbour/core/commit/886f68f5b2223274fb0b8780b7043a8d5c847c7e",
-      "sha": "886f68f5b2223274fb0b8780b7043a8d5c847c7e",
-      "short_sha": "886f68f",
-      "subject": "2026-12-17 22:08 UTC+0100 Aleksander Czajczynski (hb fki.pl)"
-    },
-    {
-      "author": "prgwiz",
-      "date": "2026-12-17T19:27:31Z",
-      "html_url": "https://github.com/harbour/core/commit/e60960fc7276d9a0cd6ee71812b0b0fb0ec8764c",
-      "sha": "e60960fc7276d9a0cd6ee71812b0b0fb0ec8764c",
-      "short_sha": "e60960f",
-      "subject": "2026-12-16 06:30 UTC-0500 Gerald Drouillard (prgwiz users.noreply.github.com) (#432)"
-    },
-    {
-      "author": "druzus",
-      "date": "2026-12-14T15:43:13Z",
-      "html_url": "https://github.com/harbour/core/commit/9ddac5e9a934d3c9b659a8db56ba3840d9b0694a",
-      "sha": "9ddac5e9a934d3c9b659a8db56ba3840d9b0694a",
-      "short_sha": "9ddac5e",
-      "subject": "2026-12-14 16:43 UTC+0100 Przemyslaw Czerpak (druzus/at/sen.waw.pl)"
-    },
-    {
-      "author": "druzus",
-      "date": "2026-12-11T02:04:17Z",
-      "html_url": "https://github.com/harbour/core/commit/c3ab0b9d45ddeadb1cea90dcd2f299bc4e622d64",
-      "sha": "c3ab0b9d45ddeadb1cea90dcd2f299bc4e622d64",
-      "short_sha": "c3ab0b9",
-      "subject": "2026-12-11 03:04 UTC+0100 Przemyslaw Czerpak (druzus/at/sen.waw.pl)"
-    },
-    {
-      "author": "druzus",
-      "date": "2026-12-10T15:14:45Z",
-      "html_url": "https://github.com/harbour/core/commit/273038bcfa7edb9e64cd232f0803024d0216f5be",
-      "sha": "273038bcfa7edb9e64cd232f0803024d0216f5be",
-      "short_sha": "273038b",
-      "subject": "2026-12-10 16:14 UTC+0100 Przemyslaw Czerpak (druzus/at/sen.waw.pl)"
-    },
-    {
-      "author": "druzus",
-      "date": "2026-12-09T13:44:30Z",
-      "html_url": "https://github.com/harbour/core/commit/c4465af245592e1c48e4997b5a0f2b352d8d2fb0",
-      "sha": "c4465af245592e1c48e4997b5a0f2b352d8d2fb0",
-      "short_sha": "c4465af",
-      "subject": "2026-12-09 14:44 UTC+0100 Przemyslaw Czerpak (druzus/at/sen.waw.pl)"
     }
   ]
 }
